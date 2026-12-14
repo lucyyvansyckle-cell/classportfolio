@@ -227,6 +227,45 @@
                     obstacles and keep work moving.
                 </p>
             </article>
+        <article class="project" aria-labelledby="worst-day-heading">
+    <h3 id="worst-day-heading">Worst Day of College</h3>
+
+    <p>
+        I built a Python text adventure where an MSU student has to get from
+        Brody to a final exam before holiday break. The player's choices
+        affect their health, score, and whether they make it to the exam.
+    </p>
+
+    <h4>How I built it</h4>
+    <p>
+        I mapped the story around the morning routine, the bus ride, and
+        the exam. I stored each choice's message and outcome in dictionaries,
+        then reused one function to validate numbered choices throughout the
+        game. That let me adjust a scene's scoring without rewriting its
+        input logic.
+    </p>
+    <p>
+        I used live weather to make the outfit decision depend on the
+        temperature. I also saved each player's best score in a JSON file
+        so it could carry over between runs.
+    </p>
+
+    <figure>
+        <img src=""
+             alt="Terminal showing the game temperature and numbered outfit choices"
+             loading="lazy">
+        <figcaption>
+            The outfit prompt uses the current temperature to determine
+            how the player's choice affects their health and score.
+        </figcaption>
+    </figure>
+
+    <p>
+        <a href="https://www.gitlab.msu.edu/masonkhi/mi-250-final-project.git">
+            View the Worst Day of College source code
+        </a>
+    </p>
+</article>
         </section>
     
         </main>
