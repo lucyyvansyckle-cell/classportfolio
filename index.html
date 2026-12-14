@@ -50,10 +50,6 @@
 
             <figure>
                 <img src="lucy.jpeg" alt="Portrait of Lucy Van Syckle" width="300">
-                <figcaption>
-                    Student, cybersecurity professional in progress,
-                    and problem solver.
-                </figcaption>
             </figure>
 
             <p><a href="#projects">Explore my work</a></p>
@@ -120,28 +116,69 @@
                     was selected for integration into the final product.
                 </p>
                 <p>
-                    <strong>What I learned:</strong> Testing provides
-                    the evidence needed to make a technical recommendation
-                    useful to decision makers.
+                    <strong>What I learned:</strong> Its very important to understand the context and implications of security decisions. 
+                    Without a clear understanding of the product and its users, a security solution may not be effective or practical.
                 </p>
             </article>
 
     <article class="project" aria-labelledby="campus-closet-heading">
-    <p class="project-label">iOS prototype</p>
+    <p class="project-label">Personal Project</p>
     <h3 id="campus-closet-heading">Campus Closet</h3>
-    <p>
-        I built an iOS marketplace prototype for Michigan State students
-        to browse clothing listings and message sellers.
+
+    <p class="project-lead">
+        iOS prototype for Michigan State students to browse
+        and post clothing rentals.
     </p>
+
+    <h4>Design and development</h4>
     <p>
-        I designed the listings feed and messaging screens in SwiftUI
-        and prototyped MSU only email sign in with Firebase.
+        I built the screens in SwiftUI and used Firebase to prototype
+        sign in with an MSU email address. On the browse screen, I put
+        price and size on each listing card so students could compare
+        items as they scrolled. I grouped the posting form into basic
+        information, daily price, and pickup details.
     </p>
+
+    <div class="campus-closet-screens">
+        <figure>
+            <img src="images/campus_closet_login.webp"
+                 alt="Campus Closet sign-in screen with email and password fields"
+                 width="728" height="1532" loading="lazy">
+            <figcaption>
+                <strong>Sign in.</strong> The screen asks for an MSU email
+                and offers separate log in and sign up options.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/campus_closet_browse.webp"
+                 alt="Browse screen with search, category filters, and a grid of clothing listings"
+                 width="740" height="1538" loading="lazy">
+            <figcaption>
+                <strong>Browse.</strong> Listings show the price and
+                size at a glance.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/campus_closet_post.webp"
+                 alt="Post an Item form with fields for clothing details, daily price, and pickup"
+                 width="734" height="1536" loading="lazy">
+            <figcaption>
+                <strong>Post an item.</strong> The form prompts students to
+                enter a daily price and pickup information.
+            </figcaption>
+        </figure>
+    </div>
+
+    <h4>What I learned</h4>
     <p>
-        <strong>What I learned:</strong> Building the sign in flow made
-        me think about who should be able to join a campus marketplace
-        and how to make that first step easy.
+        Building the sign in page made me think about who should be able
+        to join a campus marketplace and how to explain that requirement
+        before someone creates an account. Using firebase helped me prototype a working sign in flow without needing 
+        to build a backend from scratch.
     </p>
+
     <ul class="project-tags" aria-label="Technologies used">
         <li>Swift</li>
         <li>SwiftUI</li>
@@ -191,22 +228,6 @@
                 </p>
             </article>
         </section>
-    <section id="field-notes" aria-labelledby="field-notes-heading">
-    <h2 id="field-notes-heading">Current Research</h2>
-
-    <article class="field-note">
-        <h3>What makes a phishing email feel real?</h3>
-        <p>
-            Imagine getting an email that says your tuition payment is late.
-            Would you spot the unfamiliar sender address, or would the
-            deadline get your attention first?
-        </p>
-        <p>
-            For my research proposal, I’m looking at which cues make college
-            students more likely to trust a phishing email.
-        </p>
-    </article>
-</section>
     
         </main>
 
@@ -216,7 +237,7 @@
             <h2 id="contact-heading">Contact Info</h2>
             <p>
                 I’m exploring early career opportunities in cybersecurity.
-                If you’d like to talk security or ask about one of my projects,
+                If you’d like to talk or ask about one of my projects,
                 I’d love to hear from you.
             </p>
 

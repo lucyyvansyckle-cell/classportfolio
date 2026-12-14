@@ -143,7 +143,7 @@ li {
 /* 20. Intro section */
 #intro {
     text-align: center;
-    border-top: 5px solid var(--accent);
+    border: none;
 }
 
 /* 21. Individual projects */
@@ -548,5 +548,40 @@ section,
     .site-footer,
     .theme-toggle {
         transition: none;
+    }
+}
+
+#projects .project-featured[aria-labelledby="campus-closet-heading"] {
+    border: none;
+}
+
+.campus-closet-screens {
+    display: grid;
+    gap: 1.5rem;
+    margin-block: 1.5rem;
+}
+
+.campus-closet-screens figure {
+    min-width: 0;
+    margin: 0;
+}
+
+.campus-closet-screens img {
+    width: min(100%, 220px);
+    height: auto;
+    margin: 0 auto 0.75rem;
+    box-shadow: none;
+}
+
+.campus-closet-screens figcaption {
+    max-width: 30ch;
+    margin-inline: auto;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+@media (min-width: 600px) {
+    .campus-closet-screens {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
